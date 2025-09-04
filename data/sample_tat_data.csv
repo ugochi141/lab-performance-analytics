@@ -1,0 +1,21 @@
+order_id,patient_id,test_name,priority,department,collected_time,received_time,resulted_time,tat_minutes,shift,technician,day_of_week,volume
+ORD001,PT1001,CBC,routine,Hematology,2024-01-15 08:30:00,2024-01-15 08:35:00,2024-01-15 09:15:00,45,first,Tech_A,Monday,125
+ORD002,PT1002,BMP,stat,Chemistry,2024-01-15 08:45:00,2024-01-15 08:48:00,2024-01-15 09:05:00,20,first,Tech_B,Monday,125
+ORD003,PT1003,Troponin,critical,Chemistry,2024-01-15 09:00:00,2024-01-15 09:02:00,2024-01-15 09:12:00,12,first,Tech_A,Monday,125
+ORD004,PT1004,UA,routine,Urinalysis,2024-01-15 09:15:00,2024-01-15 09:20:00,2024-01-15 10:30:00,75,first,Tech_C,Monday,125
+ORD005,PT1005,PT/INR,stat,Coagulation,2024-01-15 09:30:00,2024-01-15 09:33:00,2024-01-15 09:55:00,25,first,Tech_B,Monday,125
+ORD006,PT1006,Lipid Panel,routine,Chemistry,2024-01-15 10:00:00,2024-01-15 10:05:00,2024-01-15 11:15:00,75,first,Tech_D,Monday,130
+ORD007,PT1007,TSH,routine,Chemistry,2024-01-15 10:30:00,2024-01-15 10:35:00,2024-01-15 11:45:00,75,first,Tech_A,Monday,130
+ORD008,PT1008,Blood Culture,stat,Microbiology,2024-01-15 11:00:00,2024-01-15 11:03:00,2024-01-15 11:25:00,25,first,Tech_E,Monday,135
+ORD009,PT1009,HbA1c,routine,Chemistry,2024-01-15 11:30:00,2024-01-15 11:35:00,2024-01-15 12:50:00,80,first,Tech_B,Monday,135
+ORD010,PT1010,Lactate,critical,Chemistry,2024-01-15 12:00:00,2024-01-15 12:02:00,2024-01-15 12:10:00,10,first,Tech_A,Monday,140
+ORD011,PT1011,CMP,routine,Chemistry,2024-01-15 14:00:00,2024-01-15 14:05:00,2024-01-15 15:20:00,80,second,Tech_F,Monday,145
+ORD012,PT1012,CBC,stat,Hematology,2024-01-15 14:30:00,2024-01-15 14:33:00,2024-01-15 14:55:00,25,second,Tech_G,Monday,145
+ORD013,PT1013,D-Dimer,stat,Coagulation,2024-01-15 15:00:00,2024-01-15 15:03:00,2024-01-15 15:28:00,28,second,Tech_H,Monday,150
+ORD014,PT1014,BNP,stat,Chemistry,2024-01-15 15:30:00,2024-01-15 15:33:00,2024-01-15 15:58:00,28,second,Tech_F,Monday,150
+ORD015,PT1015,Glucose,critical,Chemistry,2024-01-15 16:00:00,2024-01-15 16:02:00,2024-01-15 16:11:00,11,second,Tech_G,Monday,155
+ORD016,PT1016,Electrolytes,routine,Chemistry,2024-01-15 16:30:00,2024-01-15 16:35:00,2024-01-15 17:50:00,80,second,Person2_Sam,Monday,155
+ORD017,PT1017,ALT/AST,routine,Chemistry,2024-01-15 17:00:00,2024-01-15 17:05:00,2024-01-15 18:25:00,85,second,Person2_Sam,Monday,160
+ORD018,PT1018,Amylase,stat,Chemistry,2024-01-15 17:30:00,2024-01-15 17:33:00,2024-01-15 18:00:00,30,second,Tech_H,Monday,160
+ORD019,PT1019,CK-MB,critical,Chemistry,2024-01-15 18:00:00,2024-01-15 18:02:00,2024-01-15 18:13:00,13,second,Tech_F,Monday,165
+ORD020,PT1020,Magnesium,routine,Chemistry,2024-01-15 18:30:00,2024-01-15 18:35:00,2024-01-15 19:55:00,85,second,Person2_Sam,Monday,165

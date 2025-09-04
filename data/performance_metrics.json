@@ -1,0 +1,34 @@
+{
+  "daily_metrics": {
+    "2024-01-15": {
+      "total_tests": 2845,
+      "average_tat": 48.5,
+      "stat_compliance": 82.3,
+      "critical_compliance": 95.2,
+      "routine_compliance": 71.4,
+      "peak_hour_volume": 187,
+      "staff_utilization": 78.9
+    },
+    "2024-01-14": {
+      "total_tests": 2732,
+      "average_tat": 45.2,
+      "stat_compliance": 85.7,
+      "critical_compliance": 97.1,
+      "routine_compliance": 75.3,
+      "peak_hour_volume": 173,
+      "staff_utilization": 76.4
+    }
+  },
+  "shift_performance": {
+    "first": {"avg_tat": 42.3, "compliance": 81.5},
+    "second": {"avg_tat": 71.2, "compliance": 48.3},
+    "third": {"avg_tat": 38.7, "compliance": 86.2}
+  },
+  "department_metrics": {
+    "Chemistry": {"volume": 1234, "avg_tat": 52.3},
+    "Hematology": {"volume": 876, "avg_tat": 38.7},
+    "Coagulation": {"volume": 342, "avg_tat": 31.2},
+    "Microbiology": {"volume": 287, "avg_tat": 142.5},
+    "Urinalysis": {"volume": 106, "avg_tat": 28.9}
+  }
+}
